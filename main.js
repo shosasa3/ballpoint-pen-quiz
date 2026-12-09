@@ -644,6 +644,7 @@ phina.define("QuizScene", {
     }).addChildTo( this ).setPosition( SCREEN_WIDTH * 0.5, SCREEN_HEIGHT * 0.87 );
     this.answerLinkButton.hide();
 
+    /*
     this.answerLinkButton.onpointstart = function() {
       this.scaleX = 0.98;
       this.scaleY = 0.98;
@@ -652,9 +653,14 @@ phina.define("QuizScene", {
       this.scaleX = 1.0;
       this.scaleY = 1.0;
 
-      //window.open( self.pen.url, "_blank" );
-      window.open( self.pen.url );
-      
+      window.open( self.pen.url, "_blank" );
+
+    };
+    */
+
+    // なぜかonclickでないと動かない...？
+    this.answerLinkButton.onclick = function() {
+      window.open( self.pen.url, "_blank" );
     };
 
   },

@@ -377,6 +377,9 @@ phina.define("ListScene", {
 
           // 選択したボールペンのクイズへ遷移
           sprite.onpointend = () => {
+            
+              SoundManager.play('click');
+              
               this.exit({
                   nextLabel: "quiz",
                   penIndex: i,

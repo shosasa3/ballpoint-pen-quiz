@@ -652,7 +652,9 @@ phina.define("QuizScene", {
       this.scaleX = 1.0;
       this.scaleY = 1.0;
 
-      window.open( self.pen.url, "_blank" );
+      //window.open( self.pen.url, "_blank" );
+      window.open( self.pen.url );
+      
     };
 
   },

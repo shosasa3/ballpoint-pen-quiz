@@ -379,12 +379,22 @@ phina.define("ListScene", {
           sprite.onpointend = () => {
             
               SoundManager.play('click');
-              
+
+              /*
               this.exit({
                   nextLabel: "quiz",
                   penIndex: i,
                   page: this.page
               });
+              */
+            setTimeout(() => {
+              this.exit({
+              nextLabel: "quiz",
+              penIndex: i,
+              page: this.page
+              });
+            }, 150);
+            
           };     
 
           this.penSprites.push( sprite );

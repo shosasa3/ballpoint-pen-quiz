@@ -393,8 +393,8 @@ phina.define("ListScene", {
               penIndex: i,
               page: this.page
               });
-            }, 150);
-            
+            }, 50);
+
           };     
 
           this.penSprites.push( sprite );

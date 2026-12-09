@@ -660,7 +660,7 @@ phina.define("QuizScene", {
 
     // なぜかonclickでないと動かない...？
     this.answerLinkButton.onclick = function() {
-      window.open( self.pen.url, "_blank" );
+      window.open( self.pen.url );
     };
 
   },
